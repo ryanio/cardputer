@@ -1,5 +1,10 @@
 # flint
 
+> **Moved.** Flint now lives in [ryanio/anchor](https://github.com/ryanio/anchor) under
+> [`platform/cardputer/`](https://github.com/ryanio/anchor/tree/main/platform/cardputer), with its
+> example apps in `platform/cardputer/examples/`. This repository is archived and read-only; its
+> history up to commit `617f3bf` stays here. Open issues and changes against anchor.
+
 Firmware for the M5Stack Cardputer ADV. Ten apps: a drum machine, a breathing
 coach, a marble maze and a glyph downpour you steer by tipping the unit, and
 six views over
